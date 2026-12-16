@@ -1,3 +1,13 @@
+# Retired
+
+This tap is archived. sifatul-stack is private now and installs from source:
+
+```sh
+git clone git@github.com:sifatulrabbi/sifatul-stack.git && make -C sifatul-stack/cli install
+```
+
+---
+
 # Sifatulrabbi Tap
 
 ## How do I install these formulae?
